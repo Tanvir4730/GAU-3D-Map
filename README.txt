@@ -1,0 +1,4 @@
+Extract the ZIP and open index.html in a modern browser. No installation required.
+Choose Directory to browse the six halls, seven faculties, high school and VTH. Search in English or Bangla.
+Names are listed separately from the illustrative map until building locations are confirmed. Select Add map pin and tap the building base in 2D. Pins use local browser storage where supported. Export locations as CSV before moving the file or clearing browser data.
+Source links and Google Maps searches require internet. Map geometry © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright . Landscape reference Esri World Imagery. Unofficial draft, not for navigation.
